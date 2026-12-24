@@ -1,0 +1,19 @@
+[project]
+name = "spec-gap-finder"
+version = "0.1.0"
+description = "기획서의 빈틈(규칙 충돌·정책 위험)을 찾는 AI 서비스"
+authors = [
+    { name = "Rae-Young-Lee", email = "raeyoung.works@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.25.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+spec-gap-finder = "spec_gap_finder:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
