@@ -10,5 +10,5 @@
 ```bash
 uv sync
 cp .env.example .env   # ANTHROPIC_API_KEY 입력
-uv run python hello.py
+uv run python analyze.py samples/discount_v1.md   # 빈틈 JSON 출력
 ```
